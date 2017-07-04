@@ -26,7 +26,7 @@ Recommended for 6+ players.
 
 Players start by closing their eyes and the werewolves opening theirs. After a brief pause werewolves will close their eyes again and the game will start. Everyone starts off as a villager with their controllers being white. After thirty seconds werewolves will be revealed and their controllers will turn red. Werewolves should try to kill as many humans during the hidden phase otherwise they will be outnumbered when they are revealed.
 
-## Zombies (recommended for a large amount of players, 10+)
+## Zombies
 Recommended for 10+ players.
 
 This game is somewhat like an infection based game. Zombies are trying to kill all humans within a specified range of time, otherwise humans win. All players start off as humans with their controllers being white. After a few seconds two humans will be selected to be the initial zombies, they will die and their controllers will turn red. When a player is dead, they need to stand still until resurrected as a zombie. Once resurrected, a players controller will turn green, indicating they are now a zombie and can move around. If a zombie dies, there is a chance a random human will receive a random amount of bullets. If a player has between zero and four bullets their controller will glow blue instead of white, and the trigger button of their controller can be pressed to shoot and kill one random zombie for one of their bullets. If a player receives five bullets their controller will turn magenta and they can press the trigger button to throw a Molotov and kill all alive zombies in the play area. More bullets can be collected by killing zombies either by the regular jostling or by shooting them with bullets, sometimes no bullets will spawn however.

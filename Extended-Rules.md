@@ -17,7 +17,7 @@ Recommended for 3+ players.
 Same gameplay as Custom teams, however the players will be randomly put on to one of three teams. There will be a brief period after the start countdown where players can pair up with their team members, this is indicated with a specific wobbly sound.
 
 ## Traitor
-Recommended for 6+ players.
+Recommended for 9+ players.
 
 In Traitor there are three standard teams and one player on every team is on a secret fourth team. These players will be notified by a controller vibration during the countdown phase of the game. If their are only traitors at the end, all traitors will win simultaneously.
 

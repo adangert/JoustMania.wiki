@@ -7,6 +7,7 @@ Recommended for 2+ players.
 All controllers will be different colors, upon being hit a noise will sound and the controllers color will go out indicating that the player has been defeated. 
 
 ## Custom Teams
+Minimum 3+ players.
 Recommended for 4+ players.
 
 The team of the player is indicated by the color of their controller and will need to be selected before the game starts. While team mode is selected in the main menu, players can press the A button on their controller in order to change between six teams. Those team colors will be assigned once the game starts. This mode can not be added to random mode.
@@ -17,32 +18,37 @@ Recommended for 3+ players.
 Same gameplay as Custom teams, however the players will be randomly put on to one of three teams. There will be a brief period after the start countdown where players can pair up with their team members, this is indicated with a specific wobbly sound.
 
 ## Traitor
+Minimum 6+ players.
 Recommended for 9+ players.
 
 In Traitor there are three standard teams and one player on every team is on a secret fourth team. These players will be notified by a controller vibration during the countdown phase of the game. If their are only traitors at the end, all traitors will win simultaneously.
 
 ## Werewolves
+Minimum 3+ players.
 Recommended for 6+ players.
 
 Players start by closing their eyes and the werewolves opening theirs. After a brief pause werewolves will close their eyes again and the game will start. Everyone starts off as a villager with their controllers being white. After thirty seconds werewolves will be revealed and their controllers will turn red. Werewolves should try to kill as many humans during the hidden phase otherwise they will be outnumbered when they are revealed.
 
 ## Zombies
+Minimum 4+ players.
 Recommended for 10+ players.
 
 This game is somewhat like an infection based game. Zombies are trying to kill all humans within a specified range of time, otherwise humans win. All players start off as humans with their controllers being white. After a few seconds two humans will be selected to be the initial zombies, they will die and their controllers will turn red. When a player is dead, they need to stand still until resurrected as a zombie. Once resurrected, a players controller will turn green, indicating they are now a zombie and can move around. If a zombie dies, there is a chance a random human will receive a random amount of bullets. If a player has between zero and four bullets their controller will glow blue instead of white, and the trigger button of their controller can be pressed to shoot and kill one random zombie for one of their bullets. If a player receives five bullets their controller will turn magenta and they can press the trigger button to throw a Molotov and kill all alive zombies in the play area. More bullets can be collected by killing zombies either by the regular jostling or by shooting them with bullets, sometimes no bullets will spawn however.
 
 ## Commander
+Minimum 4+ players.
 Recommended for 6+ players.
 
 In this game one player is designated as the commander, if they die the other team wins. Players are split into two teams, red and blue. During the selection phase players will decide as a team who they want their commander to be. The commander can press the triangle button on their controller to indicate they are the commander. The Blue commander will be colored green, and the red commander will be magenta. All other players can press the A button to indicate they are ready for battle and their controllers will turn white. After all players are ready, the game will start. Each team should have a designated side of the room or space, after a player dies, they need to go back to their side past a certain area or touch the wall and wait until they re-spawn. The more a player dies the longer it will take them to re-spawn every time. The still need to do this even if they re-spawn before making it back. After a couple of seconds a notification will sound and commanders will get an overdrive ability they can activate for their team by pressing the trigger button. Once pressed all of the other players on their team will get a sensitivity boost and be much harder to kill, their controllers will turn a lighter color as well. The re-spawn time for the commanders power will go up if the commanders team members die, and will go down for every kill on the enemy team. The commanders controller color will also fade from white to their regular color showing how long until they have their overdrive power.
 
 ## Swapper (necromancer)
+Minimum 3+ players
 Recommended for 4+ players.
 
 Each player starts on one of two teams, when a player dies after a brief period of time they change to the other team. The last player remaining will not switch when jostled.
 
 ## Tournament
-Recommended for 2+ players.
+Recommended for 3+ players.
 
 Every player is paired up on a 1v1 basis against another player. The player they are paired up against will have the same color controller as them. Once a player defeats his opponent, the losers controller will go out indicating that he is out of the game, and the winners controller will either turn white indicating they need to wait until they are assigned to another player, or will turn into their next players color. If a player starts off as white, they have a bye and need to wait until they are assigned to someone else. Also between matches there will be a couple of seconds of invulnerability between players as well, indicated by the controllers flashing lights.
 

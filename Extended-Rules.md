@@ -47,6 +47,10 @@ Recommended for 4+ players.
 
 Each player starts on one of two teams, when a player dies after a brief period of time they change to the other team. The last player remaining will not switch when jostled.
 
+## Fight Club
+Minimum 2+
+Two players face off each round, the champion and the challenger. The champions color is orange and the Challenger's is blue. Whomever wins becomes the champion gains one point and stays in, the loser goes to the back of the line, and a new player is selected as the new challenger. There is 4 seconds of invincibility at the beginning of each round. Rounds only last 20 seconds, otherwise both players are knocked out and a new champion and challenger are chosen. If a player's controller is green, this means they have the current highest score. The number of rounds in the game is equal to two times the number of players. If there are multiple players with the same score at the end of the game they will all face off in a FFA to determine the winner of the game. 
+
 ## Tournament
 Recommended for 3+ players.
 

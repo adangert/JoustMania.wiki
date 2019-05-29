@@ -4,7 +4,7 @@ Joustmania will start with all controllers blue, this indicates Random mode. At 
 ## Free for all
 Recommended for 2+ players.
 
-All controllers will be different colors, upon being hit a noise will sound and the controllers color will go out indicating that the player has been defeated. 
+The standard game mode, everyone has a controller, if it is jostled then the player is out of the game. When the music speeds up the sensitivity of the controllers decrease, meaning it's harder to be eliminated.All controllers will be different colors, upon being hit a noise will sound and the controllers color will go out indicating that the player has been defeated. The last player remaining the is the winner.
 
 ## Custom Teams
 Minimum 3+ players.

@@ -4,7 +4,7 @@ Joustmania will start with all controllers blue, this indicates Random mode. At 
 ## Free for all
 Recommended for 2+ players.
 
-The standard game mode, everyone has a controller, if it is jostled then the player is out of the game. When the music speeds up the sensitivity of the controllers decrease, meaning it's harder to be eliminated.All controllers will be different colors, upon being hit a noise will sound and the controllers color will go out indicating that the player has been defeated. The last player remaining the is the winner.
+The standard game mode, everyone has a controller, if it is jostled then the player is out of the game. When the music speeds up the sensitivity of the controllers decrease, meaning it's harder to be eliminated. All controllers will be different colors, upon being hit a noise will sound and the controllers color will go out indicating that the player has been defeated. The last player remaining the is the winner.
 
 ## Custom Teams
 Minimum 3+ players.
@@ -50,6 +50,11 @@ Each player starts on one of two teams, when a player dies after a brief period 
 ## Fight Club
 Minimum 2+
 Two players face off each round, the champion and the challenger. The champions color is orange and the Challenger's is blue. Whomever wins becomes the champion gains one point and stays in, the loser goes to the back of the line, and a new player is selected as the new challenger. There is 4 seconds of invincibility at the beginning of each round. Rounds only last 20 seconds, otherwise both players are knocked out and a new champion and challenger are chosen. If a player's controller is green, this means they have the current highest score. The number of rounds in the game is equal to two times the number of players. If there are multiple players with the same score at the end of the game they will all face off in a FFA to determine the winner of the game. 
+
+## Non Stop Joust
+Recommended for 2+ players.
+
+Similar to "Free for All" except that you are not eliminated if your controller is jostled - you will respawn and the game will continue for 2.5 minutes. When the music speeds up the sensitivity of the controllers decrease, meaning it's harder to be eliminated. The player who was jostled the least at the end of the 2.5 minutes is the winner.
 
 ## Tournament
 Recommended for 3+ players.

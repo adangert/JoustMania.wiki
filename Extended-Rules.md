@@ -45,7 +45,7 @@ In this game one player is designated as the commander, if they die the other te
 Minimum 3+ players
 Recommended for 4+ players.
 
-Each player starts on one of two teams, when a player dies after a brief period of time they change to the other team. The last player remaining will not switch when jostled..
+Each player starts on one of two teams, when a player dies after a brief period of time they change to the other team. The last player remaining will not switch when jostled.
 
 ## Fight Club
 Minimum 2+
